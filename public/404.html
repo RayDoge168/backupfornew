@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <title>greenlife Redirect</title>
+    <script>
+      // 把使用者原本要進的路徑存起來
+      sessionStorage.redirect = location.pathname + location.search + location.hash;
+      // 回到 GitHub Pages 的首頁（base 路徑）
+      location.replace("/Finnix/");
+    </script>
+  </head>
+  <body></body>
+</html>
